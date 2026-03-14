@@ -1,0 +1,15 @@
+#display{
+	margin:30px 10px;
+	font-size:35px;
+}
+
+button{
+	font-size: 20px;
+	font-weight: bold;
+	padding: 15px;
+
+}
+/* ボタンが押せない時の見た目 */
+button:disabled {
+  color: #ccc;
+}
